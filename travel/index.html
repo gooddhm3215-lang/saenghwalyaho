@@ -1,0 +1,144 @@
+<title>여행을 기억하다 개인정보처리방침</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=Gowun+Batang:wght@700&display=swap">
+<style>
+  /* 레이아웃: 한 단 문서, 왼쪽 정렬, 본문 폭 약 40em. 앱 아이콘의 하늘·노을색을 포인트로 */
+  :root {
+    --bg: #F7F9FB;
+    --paper: #FFFFFF;
+    --fg: #1C2733;
+    --muted: #5B6B7A;
+    --line: #DCE3EA;
+    --accent: #1468D6;      /* 아이콘 하늘색 */
+    --warm: #E8892B;        /* 아이콘 노을색 */
+    --note-bg: #FFF4E5;
+    --font-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    --font-display: "Gowun Batang", "IBM Plex Sans KR", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0F151C; --paper: #151D26; --fg: #E4EAF0; --muted: #9AA8B6; --line: #2A3542;
+      --accent: #6AA8FF; --warm: #F2A65A; --note-bg: #2A2116; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0F151C; --paper: #151D26; --fg: #E4EAF0; --muted: #9AA8B6; --line: #2A3542;
+    --accent: #6AA8FF; --warm: #F2A65A; --note-bg: #2A2116; color-scheme: dark;
+  }
+  body {
+    background: var(--bg); color: var(--fg);
+    font-family: var(--font-body); font-size: 16px; line-height: 1.75;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 32px 64px;
+  }
+  main { max-width: 42em; margin: 0 auto; display: grid; gap: 28px; }
+  header { display: grid; gap: 8px; border-bottom: 2px solid var(--accent); padding-bottom: 20px; }
+  .app { color: var(--accent); font-weight: 700; letter-spacing: 0.04em; font-size: 14px; }
+  h1 { font-family: var(--font-display); font-size: clamp(26px, 6vw, 34px); line-height: 1.3; margin: 0; text-wrap: balance; }
+  .date { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+  .draft { background: var(--note-bg); border-left: 4px solid var(--warm); padding: 12px 14px; border-radius: 6px; font-size: 14px; }
+  section { display: grid; gap: 10px; }
+  h2 { font-size: 19px; margin: 0; display: flex; gap: 10px; align-items: baseline; }
+  h2 .n { color: var(--accent); font-variant-numeric: tabular-nums; min-width: 1.4em; }
+  p, ul { margin: 0; }
+  ul { padding-left: 1.2em; display: grid; gap: 6px; }
+  .lead { font-size: 17px; }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); }
+  table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 500; font-size: 13px; letter-spacing: 0.03em; }
+  tr:last-child td { border-bottom: 0; }
+  td:first-child { font-weight: 500; white-space: nowrap; }
+  .where { color: var(--accent); font-weight: 500; }
+  a { color: var(--accent); word-break: break-all; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .contact { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: grid; gap: 4px; }
+  .contact b { display: inline-block; min-width: 5em; color: var(--muted); font-weight: 500; }
+  footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 16px; }
+</style>
+
+<main>
+  <header>
+    <div class="app">여행을 기억하다 · Android 앱</div>
+    <h1>개인정보처리방침</h1>
+    <div class="date">시행일 2026년 12월 13일 · 버전 1.1</div>
+  </header>
+
+  <p class="lead">‘여행을 기억하다’(이하 “앱”)는 회원가입이나 로그인 없이 쓰는 앱입니다. 운영자는 이용자의 기록을 별도 서버로 모으거나 저장하지 않습니다. 이 방침은 앱이 어떤 정보를 어디에 저장하는지, 어떤 경우에 외부로 전송되는지 설명합니다.</p>
+
+  <section>
+    <h2><span class="n">1</span>앱이 다루는 정보와 저장 위치</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>정보</th><th>쓰는 곳</th><th>저장 위치</th></tr></thead>
+        <tbody>
+          <tr><td>현재 위치(GPS)</td><td>장소 저장, 장소까지 거리·방향 표시, 지도에 내 위치 표시</td><td class="where">이용자 기기 안</td></tr>
+          <tr><td>사진, 사진 속 위치·촬영 시각</td><td>장소에 사진 첨부, 사진 위치로 장소 지정</td><td class="where">기기 안 앱 전용 폴더</td></tr>
+          <tr><td>장소 이름·메모, 지출, 메모 탭의 글, 알람</td><td>여행 기록, 지출 합계, 메모, 알림</td><td class="where">기기 안</td></tr>
+          <tr><td>앱 잠금 비밀번호</td><td>앱 잠금</td><td class="where">기기 안, 되돌릴 수 없는 변환값(해시)으로만</td></tr>
+          <tr><td>음성으로 읽을 문장</td><td>장소 제목·메모 읽어주기</td><td class="where">기기에 설치된 음성 엔진에서 처리</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>운영자는 위 정보에 접근할 수 없습니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">2</span>외부로 전송되는 경우</h2>
+    <ul>
+      <li><b>광고(Google AdMob)</b>: 화면 아래 광고를 보여주기 위해 Google이 광고 ID, 기기·앱 정보, IP 주소 등을 수집할 수 있습니다. 앱에 저장한 사진·메모·장소는 광고에 전달되지 않습니다.<br>
+        Google 개인정보처리방침 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a><br>
+        Google 광고 정책 <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a></li>
+      <li><b>지도(카카오맵)</b>: 저장한 장소가 모두 국내일 때 ‘전체 지도’ 화면은 카카오맵으로 열리며, 지도를 그리기 위해 보고 있는 지역, 기기·앱 정보, IP 주소가 카카오 지도 서버로 전송될 수 있습니다. 저장한 장소 목록·사진·메모는 전송되지 않습니다.<br>
+        <a href="https://policy.kakao.com/kr/privacy" target="_blank" rel="noopener">카카오 개인정보처리방침</a></li>
+      <li><b>지도(OpenStreetMap)</b>: 해외 장소가 있으면 ‘전체 지도’ 화면은 OpenStreetMap으로 열리며, 지도 그림을 받기 위해 OpenStreetMap 지도 서버에 보고 있는 지역과 IP 주소가 전송됩니다.<br>
+        <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">osmfoundation.org/wiki/Privacy_Policy</a></li>
+      <li><b>구글지도 연결</b>: ‘구글지도에서 보기’나 ‘구글지도 경로’를 누를 때만 해당 좌표와 장소 이름이 구글지도 앱으로 전달됩니다.</li>
+      <li><b>공유</b>: ‘공유’를 누르면 이용자가 고른 앱으로 사진과 글이 전달됩니다.</li>
+      <li><b>백업</b>: 백업 파일은 이용자가 정한 위치(기기 다운로드 폴더, 구글 드라이브 등)에 저장되며, 그 위치의 관리는 이용자가 합니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="n">3</span>앱 권한과 이유</h2>
+    <ul>
+      <li><b>위치</b>: 장소 저장과 거리 계산. 앱을 사용하는 동안에만 쓰며 백그라운드 위치는 쓰지 않습니다.</li>
+      <li><b>사진 위치 정보 접근</b>: 갤러리 사진에 기록된 위치를 읽어 장소에 넣습니다.</li>
+      <li><b>알림, 정확한 알람, 기기 재시작 감지</b>: 설정한 시각에 알람을 알리고, 재시작 후 알람을 다시 예약합니다.</li>
+      <li><b>생체 인증</b>: 비밀번호를 잊었을 때 폰 잠금(지문·패턴)으로 앱 잠금을 풉니다.</li>
+      <li><b>인터넷</b>: 광고와 지도 표시.</li>
+    </ul>
+    <p>사진은 기기의 카메라 앱으로 찍으며, 앱이 카메라 권한을 직접 요청하지 않습니다. 권한은 기기 설정에서 언제든 끌 수 있고, 끄면 해당 기능만 쓸 수 없게 됩니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">4</span>보관과 삭제</h2>
+    <p>기기 안의 정보는 이용자가 앱에서 지우거나 앱을 삭제하면 함께 삭제됩니다. 백업 파일은 앱을 지워도 남으므로 이용자가 직접 삭제해야 합니다. 운영자 서버에 보관하는 정보는 없습니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">5</span>이용자의 권리</h2>
+    <p>앱 안에서 기록을 직접 보고, 고치고, 지울 수 있습니다. 맞춤 광고를 원하지 않으면 기기의 <b>설정 › Google › 광고</b>(기기에 따라 <b>설정 › 개인정보 보호 › 광고</b>)에서 광고 ID를 삭제하거나 재설정할 수 있습니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">6</span>아동</h2>
+    <p>이 앱은 만 14세 미만 아동을 대상으로 하지 않습니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">7</span>방침 변경</h2>
+    <p>내용이 바뀌면 앱 업데이트와 이 페이지로 알리고, 위쪽의 시행일을 고칩니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">8</span>문의</h2>
+    <div class="contact">
+      <div><b>운영자</b> 문동환</div>
+      <div><b>이메일</b> <a href="mailto:gooddhm3215@gmail.com">gooddhm3215@gmail.com</a></div>
+    </div>
+  </section>
+
+  <footer>이 방침은 앱 버전 2.6 기준으로 작성되었습니다.</footer>
+</main>
